@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-11-28T15:11:11.507Z",
-  "startedAt": "2026-11-28T15:11:01.141Z",
+  "fetchedAt": "2026-11-29T15:14:07.681Z",
+  "startedAt": "2026-11-29T15:13:57.457Z",
   "sources": [
     {
       "year": 2024,
@@ -3991,7 +3991,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1462,
+      "totalVotesAcrossYears": 1463,
       "latestYear": 2025,
       "latestWinner": {
         "id": "7rnz3a3lLgO",
@@ -4004,7 +4004,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.4262295081967213,
+      "latestWinnerShare": 0.41935483870967744,
       "consensusWinner": "Crime City",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -4627,20 +4627,20 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 1,
-      "totalVotesAcrossYears": 30,
+      "totalVotesAcrossYears": 31,
       "latestYear": 2025,
       "latestWinner": {
         "id": "wby5B7xJ8nA",
         "name": "Original Zaahen",
         "normalizedName": "Original",
         "normalizedKey": "original",
-        "votes": 22,
+        "votes": 23,
         "position": 0,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/7rnzr8WanOl-c.png",
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.7333333333333333,
+      "latestWinnerShare": 0.7419354838709677,
       "consensusWinner": "Original",
       "consensusWins": 1,
       "changedFromPrevious": false
@@ -29322,9 +29322,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/GPgVYwvAvna/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/TwitchMains",
-      "totalVotes": 61,
-      "participantCount": 61,
-      "lastVoteAt": "2026-11-27T16:37:17.000Z",
+      "totalVotes": 62,
+      "participantCount": 62,
+      "lastVoteAt": "2026-11-29T05:58:10.000Z",
       "updatedAt": "2025-11-19T21:47:45.000Z",
       "winner": {
         "id": "7rnz3a3lLgO",
@@ -29348,9 +29348,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.4262295081967213,
+      "winnerShare": 0.41935483870967744,
       "marginVotes": 17,
-      "marginShare": 0.2786885245901639,
+      "marginShare": 0.27419354838709675,
       "options": [
         {
           "id": "7rnz3a3lLgO",
@@ -29386,6 +29386,17 @@ window.POLL_DATA = {
           "rank": 3
         },
         {
+          "id": "Q0ZpGDGEjgM",
+          "name": "High Noon Twitch",
+          "normalizedName": "High Noon",
+          "normalizedKey": "high noon",
+          "votes": 6,
+          "position": 12,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/7rnzr85EnOl-c.png",
+          "imageSourceYear": 2025,
+          "rank": 4
+        },
+        {
           "id": "3RnYb7bkmge",
           "name": "Ice King Twitch",
           "normalizedName": "Ice King",
@@ -29393,17 +29404,6 @@ window.POLL_DATA = {
           "votes": 5,
           "position": 9,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/ajnEdeAjyWV-c.png",
-          "imageSourceYear": 2025,
-          "rank": 4
-        },
-        {
-          "id": "Q0ZpGDGEjgM",
-          "name": "High Noon Twitch",
-          "normalizedName": "High Noon",
-          "normalizedKey": "high noon",
-          "votes": 5,
-          "position": 12,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/7rnzr85EnOl-c.png",
           "imageSourceYear": 2025,
           "rank": 5
         },
@@ -33114,16 +33114,16 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/40Zm4AL8kga/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/ZaahenMains",
-      "totalVotes": 30,
-      "participantCount": 30,
-      "lastVoteAt": "2026-11-01T11:56:56.000Z",
+      "totalVotes": 31,
+      "participantCount": 31,
+      "lastVoteAt": "2026-11-29T05:50:44.000Z",
       "updatedAt": "2025-11-19T21:48:23.000Z",
       "winner": {
         "id": "wby5B7xJ8nA",
         "name": "Original Zaahen",
         "normalizedName": "Original",
         "normalizedKey": "original",
-        "votes": 22,
+        "votes": 23,
         "position": 0,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/7rnzr8WanOl-c.png",
         "imageSourceYear": 2025,
@@ -33140,16 +33140,16 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.7333333333333333,
-      "marginVotes": 14,
-      "marginShare": 0.4666666666666667,
+      "winnerShare": 0.7419354838709677,
+      "marginVotes": 15,
+      "marginShare": 0.4838709677419355,
       "options": [
         {
           "id": "wby5B7xJ8nA",
           "name": "Original Zaahen",
           "normalizedName": "Original",
           "normalizedKey": "original",
-          "votes": 22,
+          "votes": 23,
           "position": 0,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/7rnzr8WanOl-c.png",
           "imageSourceYear": 2025,
