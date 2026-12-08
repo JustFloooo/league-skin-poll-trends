@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-06T15:21:35.956Z",
-  "startedAt": "2026-12-06T15:21:23.997Z",
+  "fetchedAt": "2026-12-08T17:48:06.861Z",
+  "startedAt": "2026-12-08T17:47:55.972Z",
   "sources": [
     {
       "year": 2024,
@@ -2209,7 +2209,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1943,
+      "totalVotesAcrossYears": 1944,
       "latestYear": 2025,
       "latestWinner": {
         "id": "7MZ0rmXm1no",
@@ -2222,7 +2222,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.4583333333333333,
+      "latestWinnerShare": 0.4520547945205479,
       "consensusWinner": "Shamrock",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -18514,9 +18514,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/LVyK2zYmbZ0/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/malphitemains",
-      "totalVotes": 72,
-      "participantCount": 72,
-      "lastVoteAt": "2026-11-26T03:49:56.000Z",
+      "totalVotes": 73,
+      "participantCount": 73,
+      "lastVoteAt": "2026-12-08T15:59:25.000Z",
       "updatedAt": "2025-11-19T21:46:00.000Z",
       "winner": {
         "id": "7MZ0rmXm1no",
@@ -18530,19 +18530,19 @@ window.POLL_DATA = {
         "rank": 1
       },
       "runnerUp": {
-        "id": "w4nWb252QyA",
-        "name": "Old God Malphite",
-        "normalizedName": "Old God",
-        "normalizedKey": "old god",
+        "id": "ajnE73Q3BZW",
+        "name": "Mecha Malphite",
+        "normalizedName": "Mecha",
+        "normalizedKey": "mecha",
         "votes": 7,
-        "position": 12,
-        "imageUrl": "https://cdn.strawpoll.com/images/polls/options/bVg8P4legYa-c.png",
+        "position": 6,
+        "imageUrl": "https://cdn.strawpoll.com/images/polls/options/YVyPEkqBnNd-c.png",
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.4583333333333333,
+      "winnerShare": 0.4520547945205479,
       "marginVotes": 26,
-      "marginShare": 0.3611111111111111,
+      "marginShare": 0.3561643835616438,
       "options": [
         {
           "id": "7MZ0rmXm1no",
@@ -18556,6 +18556,17 @@ window.POLL_DATA = {
           "rank": 1
         },
         {
+          "id": "ajnE73Q3BZW",
+          "name": "Mecha Malphite",
+          "normalizedName": "Mecha",
+          "normalizedKey": "mecha",
+          "votes": 7,
+          "position": 6,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/YVyPEkqBnNd-c.png",
+          "imageSourceYear": 2025,
+          "rank": 2
+        },
+        {
           "id": "w4nWb252QyA",
           "name": "Old God Malphite",
           "normalizedName": "Old God",
@@ -18563,17 +18574,6 @@ window.POLL_DATA = {
           "votes": 7,
           "position": 12,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/bVg8P4legYa-c.png",
-          "imageSourceYear": 2025,
-          "rank": 2
-        },
-        {
-          "id": "ajnE73Q3BZW",
-          "name": "Mecha Malphite",
-          "normalizedName": "Mecha",
-          "normalizedKey": "mecha",
-          "votes": 6,
-          "position": 6,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/YVyPEkqBnNd-c.png",
           "imageSourceYear": 2025,
           "rank": 3
         },
