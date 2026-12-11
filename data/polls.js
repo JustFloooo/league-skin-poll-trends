@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-10T22:05:22.312Z",
-  "startedAt": "2026-12-10T22:05:11.693Z",
+  "fetchedAt": "2026-12-11T22:58:25.439Z",
+  "startedAt": "2026-12-11T22:58:14.439Z",
   "sources": [
     {
       "year": 2024,
@@ -728,7 +728,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1680,
+      "totalVotesAcrossYears": 1681,
       "latestYear": 2025,
       "latestWinner": {
         "id": "w4nWb2mA3yA",
@@ -741,7 +741,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.5238095238095238,
+      "latestWinnerShare": 0.515625,
       "consensusWinner": "Corgi",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -1232,7 +1232,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1919,
+      "totalVotesAcrossYears": 1920,
       "latestYear": 2025,
       "latestWinner": {
         "id": "DwyodBAbXnA",
@@ -1245,7 +1245,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.24468085106382978,
+      "latestWinnerShare": 0.24210526315789474,
       "consensusWinner": "Cafe Cuties",
       "consensusWins": 2,
       "changedFromPrevious": true
@@ -4383,20 +4383,20 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 901,
+      "totalVotesAcrossYears": 902,
       "latestYear": 2025,
       "latestWinner": {
         "id": "YVyPNqNeAgN",
         "name": "Radiant Wukong",
         "normalizedName": "Radiant",
         "normalizedKey": "radiant",
-        "votes": 11,
+        "votes": 12,
         "position": 5,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/jVyG61lkZ7E-c.png",
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.2619047619047619,
+      "latestWinnerShare": 0.27906976744186046,
       "consensusWinner": "Radiant",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -8817,9 +8817,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/eNg6vJL83gA/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/CorkiMains",
-      "totalVotes": 63,
-      "participantCount": 63,
-      "lastVoteAt": "2026-11-10T07:49:03.000Z",
+      "totalVotes": 64,
+      "participantCount": 64,
+      "lastVoteAt": "2026-12-11T08:04:31.000Z",
       "updatedAt": "2025-11-19T21:44:31.000Z",
       "winner": {
         "id": "w4nWb2mA3yA",
@@ -8843,9 +8843,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.5238095238095238,
+      "winnerShare": 0.515625,
       "marginVotes": 25,
-      "marginShare": 0.3968253968253968,
+      "marginShare": 0.390625,
       "options": [
         {
           "id": "w4nWb2mA3yA",
@@ -8881,6 +8881,17 @@ window.POLL_DATA = {
           "rank": 3
         },
         {
+          "id": "7rnz3aJwlgO",
+          "name": "Dragonwing Corki",
+          "normalizedName": "Dragonwing",
+          "normalizedKey": "dragonwing",
+          "votes": 4,
+          "position": 6,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/xVg7vXAKnrR-c.png",
+          "imageSourceYear": 2025,
+          "rank": 4
+        },
+        {
           "id": "ajnE73P0mZW",
           "name": "Red Baron Corki",
           "normalizedName": "Red Baron",
@@ -8889,7 +8900,7 @@ window.POLL_DATA = {
           "position": 3,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/e2naoz9pZBO-c.png",
           "imageSourceYear": 2025,
-          "rank": 4
+          "rank": 5
         },
         {
           "id": "40ZmG9WJona",
@@ -8899,17 +8910,6 @@ window.POLL_DATA = {
           "votes": 3,
           "position": 5,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/w4nW7R93nAL-c.png",
-          "imageSourceYear": 2025,
-          "rank": 5
-        },
-        {
-          "id": "7rnz3aJwlgO",
-          "name": "Dragonwing Corki",
-          "normalizedName": "Dragonwing",
-          "normalizedKey": "dragonwing",
-          "votes": 3,
-          "position": 6,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/xVg7vXAKnrR-c.png",
           "imageSourceYear": 2025,
           "rank": 6
         },
@@ -12371,9 +12371,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/B2ZB94O7QgJ/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/GwenMains",
-      "totalVotes": 94,
-      "participantCount": 94,
-      "lastVoteAt": "2026-12-08T18:02:34.000Z",
+      "totalVotes": 95,
+      "participantCount": 95,
+      "lastVoteAt": "2026-12-10T23:29:39.000Z",
       "updatedAt": "2025-11-19T21:45:00.000Z",
       "winner": {
         "id": "DwyodBAbXnA",
@@ -12391,15 +12391,15 @@ window.POLL_DATA = {
         "name": "Cafe Cuties Gwen",
         "normalizedName": "Cafe Cuties",
         "normalizedKey": "cafe cuties",
-        "votes": 21,
+        "votes": 22,
         "position": 2,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/1Mnwr61Ay7D-c.png",
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.24468085106382978,
-      "marginVotes": 2,
-      "marginShare": 0.02127659574468085,
+      "winnerShare": 0.24210526315789474,
+      "marginVotes": 1,
+      "marginShare": 0.010526315789473684,
       "options": [
         {
           "id": "DwyodBAbXnA",
@@ -12417,7 +12417,7 @@ window.POLL_DATA = {
           "name": "Cafe Cuties Gwen",
           "normalizedName": "Cafe Cuties",
           "normalizedKey": "cafe cuties",
-          "votes": 21,
+          "votes": 22,
           "position": 2,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/1Mnwr61Ay7D-c.png",
           "imageSourceYear": 2025,
@@ -31689,16 +31689,16 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/2ayLQaeGvn4/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/WukongMains",
-      "totalVotes": 42,
-      "participantCount": 42,
-      "lastVoteAt": "2026-12-03T04:27:50.000Z",
+      "totalVotes": 43,
+      "participantCount": 43,
+      "lastVoteAt": "2026-12-11T08:08:11.000Z",
       "updatedAt": "2025-11-19T21:48:09.000Z",
       "winner": {
         "id": "YVyPNqNeAgN",
         "name": "Radiant Wukong",
         "normalizedName": "Radiant",
         "normalizedKey": "radiant",
-        "votes": 11,
+        "votes": 12,
         "position": 5,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/jVyG61lkZ7E-c.png",
         "imageSourceYear": 2025,
@@ -31715,16 +31715,16 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.2619047619047619,
-      "marginVotes": 5,
-      "marginShare": 0.11904761904761904,
+      "winnerShare": 0.27906976744186046,
+      "marginVotes": 6,
+      "marginShare": 0.13953488372093023,
       "options": [
         {
           "id": "YVyPNqNeAgN",
           "name": "Radiant Wukong",
           "normalizedName": "Radiant",
           "normalizedKey": "radiant",
-          "votes": 11,
+          "votes": 12,
           "position": 5,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/jVyG61lkZ7E-c.png",
           "imageSourceYear": 2025,
