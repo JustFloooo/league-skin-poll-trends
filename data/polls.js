@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-12T21:43:15.043Z",
-  "startedAt": "2026-12-12T21:43:04.011Z",
+  "fetchedAt": "2026-12-13T21:00:19.063Z",
+  "startedAt": "2026-12-13T21:00:07.008Z",
   "sources": [
     {
       "year": 2024,
@@ -92,7 +92,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 5876,
+      "totalVotesAcrossYears": 5877,
       "latestYear": 2025,
       "latestWinner": {
         "id": "poy9DpYJwZJ",
@@ -105,7 +105,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.3064516129032258,
+      "latestWinnerShare": 0.30522088353413657,
       "consensusWinner": "Spirit Blossom",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -3599,23 +3599,23 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1340,
+      "totalVotesAcrossYears": 1341,
       "latestYear": 2025,
       "latestWinner": {
-        "id": "bVg8AlAzNZY",
-        "name": "Immortal Journey Soraka",
-        "normalizedName": "Immortal Journey",
-        "normalizedKey": "immortal journey",
+        "id": "jVyGereO6g7",
+        "name": "Dawnbringer Soraka",
+        "normalizedName": "Dawnbringer",
+        "normalizedKey": "dawnbringer",
         "votes": 17,
-        "position": 15,
-        "imageUrl": "https://cdn.strawpoll.com/images/polls/options/e7ZJdYwPn3K-c.png",
+        "position": 10,
+        "imageUrl": "https://cdn.strawpoll.com/images/polls/options/3RnYeYDmneA-c.png",
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.2698412698412698,
+      "latestWinnerShare": 0.265625,
       "consensusWinner": "Dawnbringer",
-      "consensusWins": 3,
-      "changedFromPrevious": false
+      "consensusWins": 4,
+      "changedFromPrevious": true
     },
     {
       "champion": "Swain",
@@ -3795,7 +3795,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 773,
+      "totalVotesAcrossYears": 774,
       "latestYear": 2025,
       "latestWinner": {
         "id": "GeZAzvzb8yV",
@@ -3808,7 +3808,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.3611111111111111,
+      "latestWinnerShare": 0.35135135135135137,
       "consensusWinner": "Armor of the Fifth Age",
       "consensusWins": 4,
       "changedFromPrevious": true
@@ -4243,20 +4243,20 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1671,
+      "totalVotesAcrossYears": 1672,
       "latestYear": 2025,
       "latestWinner": {
         "id": "kogjGMGQ3Z6",
         "name": "Soul Fighter Viego",
         "normalizedName": "Soul Fighter",
         "normalizedKey": "soul fighter",
-        "votes": 37,
+        "votes": 38,
         "position": 5,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/40Zm01jRgaR-c.png",
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.5362318840579711,
+      "latestWinnerShare": 0.5428571428571428,
       "consensusWinner": "Soul Fighter",
       "consensusWins": 3,
       "changedFromPrevious": false
@@ -5036,9 +5036,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/NMnQNewrBg6/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/AhriMains",
-      "totalVotes": 248,
-      "participantCount": 248,
-      "lastVoteAt": "2026-12-03T07:37:45.000Z",
+      "totalVotes": 249,
+      "participantCount": 249,
+      "lastVoteAt": "2026-12-13T03:18:35.000Z",
       "updatedAt": "2025-11-19T21:43:55.000Z",
       "winner": {
         "id": "poy9DpYJwZJ",
@@ -5062,9 +5062,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.3064516129032258,
+      "winnerShare": 0.30522088353413657,
       "marginVotes": 34,
-      "marginShare": 0.13709677419354838,
+      "marginShare": 0.13654618473895583,
       "options": [
         {
           "id": "poy9DpYJwZJ",
@@ -5144,6 +5144,17 @@ window.POLL_DATA = {
           "rank": 7
         },
         {
+          "id": "wby5B7a57nA",
+          "name": "Original Ahri",
+          "normalizedName": "Original",
+          "normalizedKey": "original",
+          "votes": 7,
+          "position": 0,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/XOgOOeEGg3o-c.png",
+          "imageSourceYear": 2025,
+          "rank": 8
+        },
+        {
           "id": "DwyodBYvNnA",
           "name": "Midnight Ahri",
           "normalizedName": "Midnight",
@@ -5151,17 +5162,6 @@ window.POLL_DATA = {
           "votes": 7,
           "position": 2,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/e7ZJdw4Kn3K-c.png",
-          "imageSourceYear": 2025,
-          "rank": 8
-        },
-        {
-          "id": "wby5B7a57nA",
-          "name": "Original Ahri",
-          "normalizedName": "Original",
-          "normalizedKey": "original",
-          "votes": 6,
-          "position": 0,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/XOgOOeEGg3o-c.png",
           "imageSourceYear": 2025,
           "rank": 9
         },
@@ -26812,11 +26812,22 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/X3nkPQ8rQgE/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/SorakaMains",
-      "totalVotes": 63,
-      "participantCount": 63,
-      "lastVoteAt": "2026-11-01T11:48:42.000Z",
+      "totalVotes": 64,
+      "participantCount": 64,
+      "lastVoteAt": "2026-12-13T01:28:58.000Z",
       "updatedAt": "2025-11-19T21:47:24.000Z",
       "winner": {
+        "id": "jVyGereO6g7",
+        "name": "Dawnbringer Soraka",
+        "normalizedName": "Dawnbringer",
+        "normalizedKey": "dawnbringer",
+        "votes": 17,
+        "position": 10,
+        "imageUrl": "https://cdn.strawpoll.com/images/polls/options/3RnYeYDmneA-c.png",
+        "imageSourceYear": 2025,
+        "rank": 1
+      },
+      "runnerUp": {
         "id": "bVg8AlAzNZY",
         "name": "Immortal Journey Soraka",
         "normalizedName": "Immortal Journey",
@@ -26825,23 +26836,23 @@ window.POLL_DATA = {
         "position": 15,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/e7ZJdYwPn3K-c.png",
         "imageSourceYear": 2025,
-        "rank": 1
-      },
-      "runnerUp": {
-        "id": "jVyGereO6g7",
-        "name": "Dawnbringer Soraka",
-        "normalizedName": "Dawnbringer",
-        "normalizedKey": "dawnbringer",
-        "votes": 16,
-        "position": 10,
-        "imageUrl": "https://cdn.strawpoll.com/images/polls/options/3RnYeYDmneA-c.png",
-        "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.2698412698412698,
-      "marginVotes": 1,
-      "marginShare": 0.015873015873015872,
+      "winnerShare": 0.265625,
+      "marginVotes": 0,
+      "marginShare": 0,
       "options": [
+        {
+          "id": "jVyGereO6g7",
+          "name": "Dawnbringer Soraka",
+          "normalizedName": "Dawnbringer",
+          "normalizedKey": "dawnbringer",
+          "votes": 17,
+          "position": 10,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/3RnYeYDmneA-c.png",
+          "imageSourceYear": 2025,
+          "rank": 1
+        },
         {
           "id": "bVg8AlAzNZY",
           "name": "Immortal Journey Soraka",
@@ -26850,17 +26861,6 @@ window.POLL_DATA = {
           "votes": 17,
           "position": 15,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/e7ZJdYwPn3K-c.png",
-          "imageSourceYear": 2025,
-          "rank": 1
-        },
-        {
-          "id": "jVyGereO6g7",
-          "name": "Dawnbringer Soraka",
-          "normalizedName": "Dawnbringer",
-          "normalizedKey": "dawnbringer",
-          "votes": 16,
-          "position": 10,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/3RnYeYDmneA-c.png",
           "imageSourceYear": 2025,
           "rank": 2
         },
@@ -27957,9 +27957,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/7rnzVA2aanO/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/taricmains",
-      "totalVotes": 36,
-      "participantCount": 36,
-      "lastVoteAt": "2026-11-01T11:50:22.000Z",
+      "totalVotes": 37,
+      "participantCount": 37,
+      "lastVoteAt": "2026-12-13T01:25:22.000Z",
       "updatedAt": "2025-11-19T21:47:34.000Z",
       "winner": {
         "id": "GeZAzvzb8yV",
@@ -27977,15 +27977,15 @@ window.POLL_DATA = {
         "name": "Armor of the Fifth Age Taric",
         "normalizedName": "Armor of the Fifth Age",
         "normalizedKey": "armor of the fifth age",
-        "votes": 11,
+        "votes": 12,
         "position": 2,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/NPgxd88Kg2r-c.png",
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.3611111111111111,
-      "marginVotes": 2,
-      "marginShare": 0.05555555555555555,
+      "winnerShare": 0.35135135135135137,
+      "marginVotes": 1,
+      "marginShare": 0.02702702702702703,
       "options": [
         {
           "id": "GeZAzvzb8yV",
@@ -28003,7 +28003,7 @@ window.POLL_DATA = {
           "name": "Armor of the Fifth Age Taric",
           "normalizedName": "Armor of the Fifth Age",
           "normalizedKey": "armor of the fifth age",
-          "votes": 11,
+          "votes": 12,
           "position": 2,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/NPgxd88Kg2r-c.png",
           "imageSourceYear": 2025,
@@ -30857,16 +30857,16 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/jVyG2OaQYZ7/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/ViegoMains",
-      "totalVotes": 69,
-      "participantCount": 69,
-      "lastVoteAt": "2026-11-06T17:21:58.000Z",
+      "totalVotes": 70,
+      "participantCount": 70,
+      "lastVoteAt": "2026-12-13T20:08:54.000Z",
       "updatedAt": "2025-11-19T21:48:02.000Z",
       "winner": {
         "id": "kogjGMGQ3Z6",
         "name": "Soul Fighter Viego",
         "normalizedName": "Soul Fighter",
         "normalizedKey": "soul fighter",
-        "votes": 37,
+        "votes": 38,
         "position": 5,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/40Zm01jRgaR-c.png",
         "imageSourceYear": 2025,
@@ -30883,16 +30883,16 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.5362318840579711,
-      "marginVotes": 27,
-      "marginShare": 0.391304347826087,
+      "winnerShare": 0.5428571428571428,
+      "marginVotes": 28,
+      "marginShare": 0.4,
       "options": [
         {
           "id": "kogjGMGQ3Z6",
           "name": "Soul Fighter Viego",
           "normalizedName": "Soul Fighter",
           "normalizedKey": "soul fighter",
-          "votes": 37,
+          "votes": 38,
           "position": 5,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/40Zm01jRgaR-c.png",
           "imageSourceYear": 2025,
