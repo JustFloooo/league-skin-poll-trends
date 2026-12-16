@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-15T00:49:37.713Z",
-  "startedAt": "2026-12-15T00:49:26.471Z",
+  "fetchedAt": "2026-12-16T01:59:09.071Z",
+  "startedAt": "2026-12-16T01:58:57.829Z",
   "sources": [
     {
       "year": 2024,
@@ -64,7 +64,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 8194,
+      "totalVotesAcrossYears": 8195,
       "latestYear": 2025,
       "latestWinner": {
         "id": "1Mnw3JQd5n7",
@@ -77,7 +77,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.27245508982035926,
+      "latestWinnerShare": 0.2716417910447761,
       "consensusWinner": "Prestige Blood Moon",
       "consensusWins": 3,
       "changedFromPrevious": false
@@ -92,7 +92,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 5877,
+      "totalVotesAcrossYears": 5878,
       "latestYear": 2025,
       "latestWinner": {
         "id": "poy9DpYJwZJ",
@@ -105,7 +105,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.30522088353413657,
+      "latestWinnerShare": 0.304,
       "consensusWinner": "Spirit Blossom",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -812,20 +812,20 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 2153,
+      "totalVotesAcrossYears": 2154,
       "latestYear": 2025,
       "latestWinner": {
         "id": "1Mnw3JQK0n7",
         "name": "Corporate Mundo",
         "normalizedName": "Corporate Mundo",
         "normalizedKey": "corporate mundo",
-        "votes": 74,
+        "votes": 75,
         "position": 3,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/7rnzrMJlnOl-c.png",
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.9135802469135802,
+      "latestWinnerShare": 0.9146341463414634,
       "consensusWinner": "Corporate Mundo",
       "consensusWins": 3,
       "changedFromPrevious": false
@@ -1204,7 +1204,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1646,
+      "totalVotesAcrossYears": 1647,
       "latestYear": 2025,
       "latestWinner": {
         "id": "LVyK4Bz1bn0",
@@ -1217,7 +1217,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.49206349206349204,
+      "latestWinnerShare": 0.484375,
       "consensusWinner": "Crime City",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -4852,9 +4852,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/wby5QEL1wyA/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/AatroxMains",
-      "totalVotes": 334,
-      "participantCount": 334,
-      "lastVoteAt": "2026-12-13T21:36:27.000Z",
+      "totalVotes": 335,
+      "participantCount": 335,
+      "lastVoteAt": "2026-12-15T12:40:12.000Z",
       "updatedAt": "2025-11-19T21:43:53.000Z",
       "winner": {
         "id": "1Mnw3JQd5n7",
@@ -4878,9 +4878,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.27245508982035926,
+      "winnerShare": 0.2716417910447761,
       "marginVotes": 30,
-      "marginShare": 0.08982035928143713,
+      "marginShare": 0.08955223880597014,
       "options": [
         {
           "id": "1Mnw3JQd5n7",
@@ -4909,7 +4909,7 @@ window.POLL_DATA = {
           "name": "Mecha Aatrox",
           "normalizedName": "Mecha",
           "normalizedKey": "mecha",
-          "votes": 36,
+          "votes": 37,
           "position": 2,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/eNg6N4XAgAk-c.png",
           "imageSourceYear": 2025,
@@ -5036,9 +5036,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/NMnQNewrBg6/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/AhriMains",
-      "totalVotes": 249,
-      "participantCount": 249,
-      "lastVoteAt": "2026-12-13T03:18:35.000Z",
+      "totalVotes": 250,
+      "participantCount": 250,
+      "lastVoteAt": "2026-12-15T19:44:54.000Z",
       "updatedAt": "2025-11-19T21:43:55.000Z",
       "winner": {
         "id": "poy9DpYJwZJ",
@@ -5062,9 +5062,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.30522088353413657,
+      "winnerShare": 0.304,
       "marginVotes": 34,
-      "marginShare": 0.13654618473895583,
+      "marginShare": 0.136,
       "options": [
         {
           "id": "poy9DpYJwZJ",
@@ -5177,6 +5177,17 @@ window.POLL_DATA = {
           "rank": 10
         },
         {
+          "id": "BDyNQ6147ZR",
+          "name": "Foxfire Ahri",
+          "normalizedName": "Foxfire",
+          "normalizedKey": "foxfire",
+          "votes": 5,
+          "position": 3,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/40Zm0BR2gaR-c.png",
+          "imageSourceYear": 2025,
+          "rank": 11
+        },
+        {
           "id": "6QnM5d1G7ne",
           "name": "K/DA Ahri",
           "normalizedName": "K/DA",
@@ -5185,7 +5196,7 @@ window.POLL_DATA = {
           "position": 9,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/3RnYeDdWneA-c.png",
           "imageSourceYear": 2025,
-          "rank": 11
+          "rank": 12
         },
         {
           "id": "eNg6MY2denA",
@@ -5195,17 +5206,6 @@ window.POLL_DATA = {
           "votes": 5,
           "position": 17,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/NMnQJW9Wg6Y-c.png",
-          "imageSourceYear": 2025,
-          "rank": 12
-        },
-        {
-          "id": "BDyNQ6147ZR",
-          "name": "Foxfire Ahri",
-          "normalizedName": "Foxfire",
-          "normalizedKey": "foxfire",
-          "votes": 4,
-          "position": 3,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/40Zm0BR2gaR-c.png",
           "imageSourceYear": 2025,
           "rank": 13
         },
@@ -9413,16 +9413,16 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/7MZ0kXLPRgo/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/DrMundoMains",
-      "totalVotes": 81,
-      "participantCount": 81,
-      "lastVoteAt": "2026-12-03T04:14:20.000Z",
+      "totalVotes": 82,
+      "participantCount": 82,
+      "lastVoteAt": "2026-12-15T01:55:20.000Z",
       "updatedAt": "2025-11-19T21:44:36.000Z",
       "winner": {
         "id": "1Mnw3JQK0n7",
         "name": "Corporate Mundo",
         "normalizedName": "Corporate Mundo",
         "normalizedKey": "corporate mundo",
-        "votes": 74,
+        "votes": 75,
         "position": 3,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/7rnzrMJlnOl-c.png",
         "imageSourceYear": 2025,
@@ -9439,16 +9439,16 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.9135802469135802,
-      "marginVotes": 71,
-      "marginShare": 0.8765432098765432,
+      "winnerShare": 0.9146341463414634,
+      "marginVotes": 72,
+      "marginShare": 0.8780487804878049,
       "options": [
         {
           "id": "1Mnw3JQK0n7",
           "name": "Corporate Mundo",
           "normalizedName": "Corporate Mundo",
           "normalizedKey": "corporate mundo",
-          "votes": 74,
+          "votes": 75,
           "position": 3,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/7rnzrMJlnOl-c.png",
           "imageSourceYear": 2025,
@@ -12176,9 +12176,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/poy9kaL1AgJ/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/GravesMains",
-      "totalVotes": 63,
-      "participantCount": 63,
-      "lastVoteAt": "2026-12-03T04:18:37.000Z",
+      "totalVotes": 64,
+      "participantCount": 64,
+      "lastVoteAt": "2026-12-15T01:55:44.000Z",
       "updatedAt": "2025-11-19T21:44:58.000Z",
       "winner": {
         "id": "LVyK4Bz1bn0",
@@ -12202,9 +12202,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.49206349206349204,
+      "winnerShare": 0.484375,
       "marginVotes": 20,
-      "marginShare": 0.31746031746031744,
+      "marginShare": 0.3125,
       "options": [
         {
           "id": "LVyK4Bz1bn0",
@@ -12233,7 +12233,7 @@ window.POLL_DATA = {
           "name": "Pool Party Graves",
           "normalizedName": "Pool Party",
           "normalizedKey": "pool party",
-          "votes": 5,
+          "votes": 6,
           "position": 5,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/7rnzrMkLnOl-c.png",
           "imageSourceYear": 2025,
