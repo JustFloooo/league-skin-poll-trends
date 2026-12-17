@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-16T16:48:13.262Z",
-  "startedAt": "2026-12-16T16:48:01.244Z",
+  "fetchedAt": "2026-12-17T12:32:59.261Z",
+  "startedAt": "2026-12-17T12:32:48.047Z",
   "sources": [
     {
       "year": 2024,
@@ -450,7 +450,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 2472,
+      "totalVotesAcrossYears": 2473,
       "latestYear": 2025,
       "latestWinner": {
         "id": "kjn1MzEeGnQ",
@@ -463,7 +463,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.3125,
+      "latestWinnerShare": 0.30864197530864196,
       "consensusWinner": "Snow Day",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -7274,9 +7274,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/Qrgewl8oYyp/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/bardmains",
-      "totalVotes": 80,
-      "participantCount": 80,
-      "lastVoteAt": "2026-12-03T04:12:16.000Z",
+      "totalVotes": 81,
+      "participantCount": 81,
+      "lastVoteAt": "2026-12-17T06:46:32.000Z",
       "updatedAt": "2025-11-19T21:44:15.000Z",
       "winner": {
         "id": "kjn1MzEeGnQ",
@@ -7300,9 +7300,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.3125,
+      "winnerShare": 0.30864197530864196,
       "marginVotes": 12,
-      "marginShare": 0.15,
+      "marginShare": 0.14814814814814814,
       "options": [
         {
           "id": "kjn1MzEeGnQ",
@@ -7371,6 +7371,17 @@ window.POLL_DATA = {
           "rank": 6
         },
         {
+          "id": "bVg8Al7QNZY",
+          "name": "Original Bard",
+          "normalizedName": "Original",
+          "normalizedKey": "original",
+          "votes": 4,
+          "position": 0,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/PKglKPJ1np0-c.png",
+          "imageSourceYear": 2025,
+          "rank": 7
+        },
+        {
           "id": "B2ZBaPx87gJ",
           "name": "Bard Bard",
           "normalizedName": "Bard",
@@ -7378,17 +7389,6 @@ window.POLL_DATA = {
           "votes": 4,
           "position": 3,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/e7ZJdwRBn3K-c.png",
-          "imageSourceYear": 2025,
-          "rank": 7
-        },
-        {
-          "id": "bVg8Al7QNZY",
-          "name": "Original Bard",
-          "normalizedName": "Original",
-          "normalizedKey": "original",
-          "votes": 3,
-          "position": 0,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/PKglKPJ1np0-c.png",
           "imageSourceYear": 2025,
           "rank": 8
         },
