@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-17T12:32:59.261Z",
-  "startedAt": "2026-12-17T12:32:48.047Z",
+  "fetchedAt": "2026-12-18T12:07:57.859Z",
+  "startedAt": "2026-12-18T12:07:40.293Z",
   "sources": [
     {
       "year": 2024,
@@ -616,7 +616,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 3566,
+      "totalVotesAcrossYears": 3567,
       "latestYear": 2025,
       "latestWinner": {
         "id": "NPgxGmOQQn2",
@@ -629,7 +629,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.23972602739726026,
+      "latestWinnerShare": 0.23809523809523808,
       "consensusWinner": "Battle Academia",
       "consensusWins": 3,
       "changedFromPrevious": true
@@ -784,7 +784,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 2371,
+      "totalVotesAcrossYears": 2372,
       "latestYear": 2025,
       "latestWinner": {
         "id": "w4nWb2m6JyA",
@@ -797,7 +797,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.6483516483516484,
+      "latestWinnerShare": 0.6413043478260869,
       "consensusWinner": "Winterblessed",
       "consensusWins": 4,
       "changedFromPrevious": false
@@ -8114,9 +8114,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/NPgxeAz2oZ2/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/Caitlynmains",
-      "totalVotes": 146,
-      "participantCount": 146,
-      "lastVoteAt": "2026-12-14T20:28:16.000Z",
+      "totalVotes": 147,
+      "participantCount": 147,
+      "lastVoteAt": "2026-12-18T00:21:46.000Z",
       "updatedAt": "2025-11-19T21:44:25.000Z",
       "winner": {
         "id": "NPgxGmOQQn2",
@@ -8140,9 +8140,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.23972602739726026,
+      "winnerShare": 0.23809523809523808,
       "marginVotes": 11,
-      "marginShare": 0.07534246575342465,
+      "marginShare": 0.07482993197278912,
       "options": [
         {
           "id": "NPgxGmOQQn2",
@@ -8255,6 +8255,17 @@ window.POLL_DATA = {
           "rank": 10
         },
         {
+          "id": "wby5B7aR1nA",
+          "name": "Sheriff Caitlyn",
+          "normalizedName": "Sheriff",
+          "normalizedKey": "sheriff",
+          "votes": 3,
+          "position": 2,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/PKglKPY9np0-c.png",
+          "imageSourceYear": 2025,
+          "rank": 11
+        },
+        {
           "id": "eJnvGE5w1gv",
           "name": "Headhunter Caitlyn",
           "normalizedName": "Headhunter",
@@ -8263,7 +8274,7 @@ window.POLL_DATA = {
           "position": 6,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/1Mnwr6zdy7D-c.png",
           "imageSourceYear": 2025,
-          "rank": 11
+          "rank": 12
         },
         {
           "id": "wAg3M2mV2y8",
@@ -8273,17 +8284,6 @@ window.POLL_DATA = {
           "votes": 3,
           "position": 10,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/BDyNdNXwgRO-c.png",
-          "imageSourceYear": 2025,
-          "rank": 12
-        },
-        {
-          "id": "wby5B7aR1nA",
-          "name": "Sheriff Caitlyn",
-          "normalizedName": "Sheriff",
-          "normalizedKey": "sheriff",
-          "votes": 2,
-          "position": 2,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/PKglKPY9np0-c.png",
           "imageSourceYear": 2025,
           "rank": 13
         },
@@ -9207,9 +9207,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/GeZARjLYbyV/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/DianaMains",
-      "totalVotes": 91,
-      "participantCount": 91,
-      "lastVoteAt": "2026-11-27T20:22:32.000Z",
+      "totalVotes": 92,
+      "participantCount": 92,
+      "lastVoteAt": "2026-12-17T17:20:24.000Z",
       "updatedAt": "2025-11-19T21:44:34.000Z",
       "winner": {
         "id": "w4nWb2m6JyA",
@@ -9233,9 +9233,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.6483516483516484,
+      "winnerShare": 0.6413043478260869,
       "marginVotes": 53,
-      "marginShare": 0.5824175824175825,
+      "marginShare": 0.5760869565217391,
       "options": [
         {
           "id": "w4nWb2m6JyA",
@@ -9264,7 +9264,7 @@ window.POLL_DATA = {
           "name": "Sentinel Diana",
           "normalizedName": "Sentinel",
           "normalizedKey": "sentinel",
-          "votes": 4,
+          "votes": 5,
           "position": 9,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/GeZAAoQjZV5-c.png",
           "imageSourceYear": 2025,
