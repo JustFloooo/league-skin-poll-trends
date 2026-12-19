@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-18T12:07:57.859Z",
-  "startedAt": "2026-12-18T12:07:40.293Z",
+  "fetchedAt": "2026-12-19T11:36:53.219Z",
+  "startedAt": "2026-12-19T11:36:42.044Z",
   "sources": [
     {
       "year": 2024,
@@ -1677,20 +1677,20 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1292,
+      "totalVotesAcrossYears": 1293,
       "latestYear": 2025,
       "latestWinner": {
         "id": "GJn49WORzgz",
         "name": "Faerie Queen Karma",
         "normalizedName": "Faerie Queen",
         "normalizedKey": "faerie queen",
-        "votes": 21,
+        "votes": 22,
         "position": 13,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/poy9K41AgJr-c.png",
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.42,
+      "latestWinnerShare": 0.43137254901960786,
       "consensusWinner": "Faerie Queen",
       "consensusWins": 4,
       "changedFromPrevious": false
@@ -14963,16 +14963,16 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/ajnE1Qm29nW/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/karmamains",
-      "totalVotes": 50,
-      "participantCount": 50,
-      "lastVoteAt": "2026-12-09T17:34:07.000Z",
+      "totalVotes": 51,
+      "participantCount": 51,
+      "lastVoteAt": "2026-12-19T00:33:39.000Z",
       "updatedAt": "2025-11-19T21:45:26.000Z",
       "winner": {
         "id": "GJn49WORzgz",
         "name": "Faerie Queen Karma",
         "normalizedName": "Faerie Queen",
         "normalizedKey": "faerie queen",
-        "votes": 21,
+        "votes": 22,
         "position": 13,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/poy9K41AgJr-c.png",
         "imageSourceYear": 2025,
@@ -14989,16 +14989,16 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.42,
-      "marginVotes": 15,
-      "marginShare": 0.3,
+      "winnerShare": 0.43137254901960786,
+      "marginVotes": 16,
+      "marginShare": 0.3137254901960784,
       "options": [
         {
           "id": "GJn49WORzgz",
           "name": "Faerie Queen Karma",
           "normalizedName": "Faerie Queen",
           "normalizedKey": "faerie queen",
-          "votes": 21,
+          "votes": 22,
           "position": 13,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/poy9K41AgJr-c.png",
           "imageSourceYear": 2025,
