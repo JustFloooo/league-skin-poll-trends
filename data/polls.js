@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-19T11:36:53.219Z",
-  "startedAt": "2026-12-19T11:36:42.044Z",
+  "fetchedAt": "2026-12-20T11:44:57.623Z",
+  "startedAt": "2026-12-20T11:44:46.160Z",
   "sources": [
     {
       "year": 2024,
@@ -176,20 +176,20 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 2008,
+      "totalVotesAcrossYears": 2009,
       "latestYear": 2025,
       "latestWinner": {
         "id": "e7ZJj1PodZ3",
         "name": "Moo Cow Alistar",
         "normalizedName": "Moo Cow",
         "normalizedKey": "moo cow",
-        "votes": 64,
+        "votes": 65,
         "position": 10,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/ajnEdxkNyWV-c.png",
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.7901234567901234,
+      "latestWinnerShare": 0.7926829268292683,
       "consensusWinner": "Moo Cow",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -728,7 +728,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1681,
+      "totalVotesAcrossYears": 1682,
       "latestYear": 2025,
       "latestWinner": {
         "id": "w4nWb2mA3yA",
@@ -741,7 +741,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.515625,
+      "latestWinnerShare": 0.5076923076923077,
       "consensusWinner": "Corgi",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -5676,16 +5676,16 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/6QnMQ2lGVne/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/alistarmains",
-      "totalVotes": 81,
-      "participantCount": 81,
-      "lastVoteAt": "2026-12-03T17:39:25.000Z",
+      "totalVotes": 82,
+      "participantCount": 82,
+      "lastVoteAt": "2026-12-20T00:50:46.000Z",
       "updatedAt": "2025-11-19T21:43:59.000Z",
       "winner": {
         "id": "e7ZJj1PodZ3",
         "name": "Moo Cow Alistar",
         "normalizedName": "Moo Cow",
         "normalizedKey": "moo cow",
-        "votes": 64,
+        "votes": 65,
         "position": 10,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/ajnEdxkNyWV-c.png",
         "imageSourceYear": 2025,
@@ -5702,16 +5702,16 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.7901234567901234,
-      "marginVotes": 57,
-      "marginShare": 0.7037037037037037,
+      "winnerShare": 0.7926829268292683,
+      "marginVotes": 58,
+      "marginShare": 0.7073170731707317,
       "options": [
         {
           "id": "e7ZJj1PodZ3",
           "name": "Moo Cow Alistar",
           "normalizedName": "Moo Cow",
           "normalizedKey": "moo cow",
-          "votes": 64,
+          "votes": 65,
           "position": 10,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/ajnEdxkNyWV-c.png",
           "imageSourceYear": 2025,
@@ -8817,9 +8817,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/eNg6vJL83gA/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/CorkiMains",
-      "totalVotes": 64,
-      "participantCount": 64,
-      "lastVoteAt": "2026-12-11T08:04:31.000Z",
+      "totalVotes": 65,
+      "participantCount": 65,
+      "lastVoteAt": "2026-12-20T09:55:53.000Z",
       "updatedAt": "2025-11-19T21:44:31.000Z",
       "winner": {
         "id": "w4nWb2mA3yA",
@@ -8843,9 +8843,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.515625,
+      "winnerShare": 0.5076923076923077,
       "marginVotes": 25,
-      "marginShare": 0.390625,
+      "marginShare": 0.38461538461538464,
       "options": [
         {
           "id": "w4nWb2mA3yA",
@@ -8892,6 +8892,17 @@ window.POLL_DATA = {
           "rank": 4
         },
         {
+          "id": "xVg7MeW0Kyr",
+          "name": "Astronaut Corki",
+          "normalizedName": "Astronaut",
+          "normalizedKey": "astronaut",
+          "votes": 4,
+          "position": 10,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/Q0ZprdpDnMB-c.png",
+          "imageSourceYear": 2025,
+          "rank": 5
+        },
+        {
           "id": "ajnE73P0mZW",
           "name": "Red Baron Corki",
           "normalizedName": "Red Baron",
@@ -8900,7 +8911,7 @@ window.POLL_DATA = {
           "position": 3,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/e2naoz9pZBO-c.png",
           "imageSourceYear": 2025,
-          "rank": 5
+          "rank": 6
         },
         {
           "id": "40ZmG9WJona",
@@ -8910,17 +8921,6 @@ window.POLL_DATA = {
           "votes": 3,
           "position": 5,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/w4nW7R93nAL-c.png",
-          "imageSourceYear": 2025,
-          "rank": 6
-        },
-        {
-          "id": "xVg7MeW0Kyr",
-          "name": "Astronaut Corki",
-          "normalizedName": "Astronaut",
-          "normalizedKey": "astronaut",
-          "votes": 3,
-          "position": 10,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/Q0ZprdpDnMB-c.png",
           "imageSourceYear": 2025,
           "rank": 7
         },
