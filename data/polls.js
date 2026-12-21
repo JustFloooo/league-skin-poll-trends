@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-20T11:44:57.623Z",
-  "startedAt": "2026-12-20T11:44:46.160Z",
+  "fetchedAt": "2026-12-21T14:29:46.148Z",
+  "startedAt": "2026-12-21T14:29:34.386Z",
   "sources": [
     {
       "year": 2024,
@@ -64,7 +64,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 8195,
+      "totalVotesAcrossYears": 8196,
       "latestYear": 2025,
       "latestWinner": {
         "id": "1Mnw3JQd5n7",
@@ -77,7 +77,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.2716417910447761,
+      "latestWinnerShare": 0.2708333333333333,
       "consensusWinner": "Prestige Blood Moon",
       "consensusWins": 3,
       "changedFromPrevious": false
@@ -1426,7 +1426,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1501,
+      "totalVotesAcrossYears": 1502,
       "latestYear": 2025,
       "latestWinner": {
         "id": "eJnvGEAAxgv",
@@ -1439,7 +1439,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.32786885245901637,
+      "latestWinnerShare": 0.3225806451612903,
       "consensusWinner": "Forecast",
       "consensusWins": 4,
       "changedFromPrevious": false
@@ -4852,9 +4852,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/wby5QEL1wyA/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/AatroxMains",
-      "totalVotes": 335,
-      "participantCount": 335,
-      "lastVoteAt": "2026-12-15T12:40:12.000Z",
+      "totalVotes": 336,
+      "participantCount": 336,
+      "lastVoteAt": "2026-12-21T01:53:31.000Z",
       "updatedAt": "2025-11-19T21:43:53.000Z",
       "winner": {
         "id": "1Mnw3JQd5n7",
@@ -4878,9 +4878,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.2716417910447761,
+      "winnerShare": 0.2708333333333333,
       "marginVotes": 30,
-      "marginShare": 0.08955223880597014,
+      "marginShare": 0.08928571428571429,
       "options": [
         {
           "id": "1Mnw3JQd5n7",
@@ -4920,7 +4920,7 @@ window.POLL_DATA = {
           "name": "Prestige Blood Moon Aatrox",
           "normalizedName": "Prestige Blood Moon",
           "normalizedKey": "prestige blood moon",
-          "votes": 36,
+          "votes": 37,
           "position": 5,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/mpnbNOdEn5J-c.png",
           "imageSourceYear": 2025,
@@ -13318,9 +13318,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/wAg3QXLNMy8/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/Janna",
-      "totalVotes": 61,
-      "participantCount": 61,
-      "lastVoteAt": "2026-11-01T11:30:53.000Z",
+      "totalVotes": 62,
+      "participantCount": 62,
+      "lastVoteAt": "2026-12-20T19:26:15.000Z",
       "updatedAt": "2025-11-19T21:45:11.000Z",
       "winner": {
         "id": "eJnvGEAAxgv",
@@ -13344,9 +13344,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.32786885245901637,
+      "winnerShare": 0.3225806451612903,
       "marginVotes": 11,
-      "marginShare": 0.18032786885245902,
+      "marginShare": 0.1774193548387097,
       "options": [
         {
           "id": "eJnvGEAAxgv",
@@ -13371,6 +13371,17 @@ window.POLL_DATA = {
           "rank": 2
         },
         {
+          "id": "wAg3M2XXly8",
+          "name": "Bewitching Janna",
+          "normalizedName": "Bewitching",
+          "normalizedKey": "bewitching",
+          "votes": 7,
+          "position": 9,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/xVg7vXoenrR-c.png",
+          "imageSourceYear": 2025,
+          "rank": 3
+        },
+        {
           "id": "NPgxGmAAen2",
           "name": "Sacred Sword Janna",
           "normalizedName": "Sacred Sword",
@@ -13378,17 +13389,6 @@ window.POLL_DATA = {
           "votes": 6,
           "position": 8,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/w4nW7RxNnAL-c.png",
-          "imageSourceYear": 2025,
-          "rank": 3
-        },
-        {
-          "id": "wAg3M2XXly8",
-          "name": "Bewitching Janna",
-          "normalizedName": "Bewitching",
-          "normalizedKey": "bewitching",
-          "votes": 6,
-          "position": 9,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/xVg7vXoenrR-c.png",
           "imageSourceYear": 2025,
           "rank": 4
         },
