@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-22T13:38:12.746Z",
-  "startedAt": "2026-12-22T13:38:00.811Z",
+  "fetchedAt": "2026-12-23T13:15:17.515Z",
+  "startedAt": "2026-12-23T13:15:07.000Z",
   "sources": [
     {
       "year": 2024,
@@ -1845,7 +1845,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 876,
+      "totalVotesAcrossYears": 877,
       "latestYear": 2025,
       "latestWinner": {
         "id": "PbZqxdAGAgN",
@@ -1858,7 +1858,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.34285714285714286,
+      "latestWinnerShare": 0.3333333333333333,
       "consensusWinner": "DWG",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -16111,9 +16111,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/w4nWW5PBlnA/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/Kennenmains",
-      "totalVotes": 35,
-      "participantCount": 35,
-      "lastVoteAt": "2026-12-22T07:27:45.000Z",
+      "totalVotes": 36,
+      "participantCount": 36,
+      "lastVoteAt": "2026-12-23T12:43:51.000Z",
       "updatedAt": "2025-11-19T21:45:36.000Z",
       "winner": {
         "id": "PbZqxdAGAgN",
@@ -16137,9 +16137,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.34285714285714286,
+      "winnerShare": 0.3333333333333333,
       "marginVotes": 6,
-      "marginShare": 0.17142857142857143,
+      "marginShare": 0.16666666666666666,
       "options": [
         {
           "id": "PbZqxdAGAgN",
@@ -16186,6 +16186,17 @@ window.POLL_DATA = {
           "rank": 4
         },
         {
+          "id": "BJnXbWQ3kZv",
+          "name": "Infernal Kennen",
+          "normalizedName": "Infernal",
+          "normalizedKey": "infernal",
+          "votes": 3,
+          "position": 8,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/e2naoz7lZBO-c.png",
+          "imageSourceYear": 2025,
+          "rank": 5
+        },
+        {
           "id": "mpnbbQ7Wbn5",
           "name": "Astronaut Kennen",
           "normalizedName": "Astronaut",
@@ -16193,17 +16204,6 @@ window.POLL_DATA = {
           "votes": 3,
           "position": 10,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/w4nW7RBlnAL-c.png",
-          "imageSourceYear": 2025,
-          "rank": 5
-        },
-        {
-          "id": "BJnXbWQ3kZv",
-          "name": "Infernal Kennen",
-          "normalizedName": "Infernal",
-          "normalizedKey": "infernal",
-          "votes": 2,
-          "position": 8,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/e2naoz7lZBO-c.png",
           "imageSourceYear": 2025,
           "rank": 6
         },
