@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-23T13:15:17.515Z",
-  "startedAt": "2026-12-23T13:15:07.000Z",
+  "fetchedAt": "2026-12-24T13:25:21.403Z",
+  "startedAt": "2026-12-24T13:25:10.530Z",
   "sources": [
     {
       "year": 2024,
@@ -2181,7 +2181,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 2604,
+      "totalVotesAcrossYears": 2605,
       "latestYear": 2025,
       "latestWinner": {
         "id": "YVyPNqY7AgN",
@@ -2194,7 +2194,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.44554455445544555,
+      "latestWinnerShare": 0.4411764705882353,
       "consensusWinner": "Elementalist",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -18220,9 +18220,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/mpnb178rGy5/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/lux",
-      "totalVotes": 101,
-      "participantCount": 101,
-      "lastVoteAt": "2026-12-22T09:37:40.000Z",
+      "totalVotes": 102,
+      "participantCount": 102,
+      "lastVoteAt": "2026-12-23T21:11:59.000Z",
       "updatedAt": "2025-11-19T21:45:59.000Z",
       "winner": {
         "id": "YVyPNqY7AgN",
@@ -18246,9 +18246,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.44554455445544555,
+      "winnerShare": 0.4411764705882353,
       "marginVotes": 30,
-      "marginShare": 0.297029702970297,
+      "marginShare": 0.29411764705882354,
       "options": [
         {
           "id": "YVyPNqY7AgN",
@@ -18277,7 +18277,7 @@ window.POLL_DATA = {
           "name": "Cosmic Lux",
           "normalizedName": "Cosmic",
           "normalizedKey": "cosmic",
-          "votes": 10,
+          "votes": 11,
           "position": 13,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/e2naoz1AZBO-c.png",
           "imageSourceYear": 2025,
