@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-24T13:25:21.403Z",
-  "startedAt": "2026-12-24T13:25:10.530Z",
+  "fetchedAt": "2026-12-25T13:13:57.885Z",
+  "startedAt": "2026-12-25T13:13:46.653Z",
   "sources": [
     {
       "year": 2024,
@@ -422,7 +422,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 2199,
+      "totalVotesAcrossYears": 2200,
       "latestYear": 2025,
       "latestWinner": {
         "id": "kogjGMzE1Z6",
@@ -435,7 +435,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.25675675675675674,
+      "latestWinnerShare": 0.25333333333333335,
       "consensusWinner": "Warring Kingdoms",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -7145,9 +7145,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/w4nWW5PzNnA/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/azirmains",
-      "totalVotes": 74,
-      "participantCount": 74,
-      "lastVoteAt": "2026-12-22T04:44:01.000Z",
+      "totalVotes": 75,
+      "participantCount": 75,
+      "lastVoteAt": "2026-12-24T14:07:22.000Z",
       "updatedAt": "2025-11-19T21:44:13.000Z",
       "winner": {
         "id": "kogjGMzE1Z6",
@@ -7171,9 +7171,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.25675675675675674,
+      "winnerShare": 0.25333333333333335,
       "marginVotes": 6,
-      "marginShare": 0.08108108108108109,
+      "marginShare": 0.08,
       "options": [
         {
           "id": "kogjGMzE1Z6",
@@ -7198,6 +7198,17 @@ window.POLL_DATA = {
           "rank": 2
         },
         {
+          "id": "GJn49Wzj6gz",
+          "name": "Elderwood Azir",
+          "normalizedName": "Elderwood",
+          "normalizedKey": "elderwood",
+          "votes": 12,
+          "position": 5,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/xVg7vXYpnrR-c.png",
+          "imageSourceYear": 2025,
+          "rank": 3
+        },
+        {
           "id": "1Mnw3JQ4jn7",
           "name": "Worlds 2022 Azir",
           "normalizedName": "Worlds 2022",
@@ -7205,17 +7216,6 @@ window.POLL_DATA = {
           "votes": 12,
           "position": 6,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/3RnYeDjBneA-c.png",
-          "imageSourceYear": 2025,
-          "rank": 3
-        },
-        {
-          "id": "GJn49Wzj6gz",
-          "name": "Elderwood Azir",
-          "normalizedName": "Elderwood",
-          "normalizedKey": "elderwood",
-          "votes": 11,
-          "position": 5,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/xVg7vXYpnrR-c.png",
           "imageSourceYear": 2025,
           "rank": 4
         },
