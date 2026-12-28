@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-27T12:47:40.327Z",
-  "startedAt": "2026-12-27T12:47:28.458Z",
+  "fetchedAt": "2026-12-28T15:46:54.880Z",
+  "startedAt": "2026-12-28T15:46:43.843Z",
   "sources": [
     {
       "year": 2024,
@@ -4383,7 +4383,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 903,
+      "totalVotesAcrossYears": 904,
       "latestYear": 2025,
       "latestWinner": {
         "id": "YVyPNqNeAgN",
@@ -4396,7 +4396,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.29545454545454547,
+      "latestWinnerShare": 0.28888888888888886,
       "consensusWinner": "Radiant",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -31689,9 +31689,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/2ayLQaeGvn4/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/WukongMains",
-      "totalVotes": 44,
-      "participantCount": 44,
-      "lastVoteAt": "2026-12-22T11:06:32.000Z",
+      "totalVotes": 45,
+      "participantCount": 45,
+      "lastVoteAt": "2026-12-27T21:43:44.000Z",
       "updatedAt": "2025-11-19T21:48:09.000Z",
       "winner": {
         "id": "YVyPNqNeAgN",
@@ -31715,9 +31715,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.29545454545454547,
+      "winnerShare": 0.28888888888888886,
       "marginVotes": 7,
-      "marginShare": 0.1590909090909091,
+      "marginShare": 0.15555555555555556,
       "options": [
         {
           "id": "YVyPNqNeAgN",
@@ -31742,6 +31742,17 @@ window.POLL_DATA = {
           "rank": 2
         },
         {
+          "id": "wAg3M2MoWy8",
+          "name": "Elderwood Wukong",
+          "normalizedName": "Elderwood",
+          "normalizedKey": "elderwood",
+          "votes": 6,
+          "position": 8,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/6QnMLw3aye9-c.png",
+          "imageSourceYear": 2025,
+          "rank": 3
+        },
+        {
           "id": "jVyGereEzg7",
           "name": "Lancer Stratus Wukong",
           "normalizedName": "Lancer Stratus",
@@ -31749,17 +31760,6 @@ window.POLL_DATA = {
           "votes": 5,
           "position": 6,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/NPgxd87rg2r-c.png",
-          "imageSourceYear": 2025,
-          "rank": 3
-        },
-        {
-          "id": "wAg3M2MoWy8",
-          "name": "Elderwood Wukong",
-          "normalizedName": "Elderwood",
-          "normalizedKey": "elderwood",
-          "votes": 5,
-          "position": 8,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/6QnMLw3aye9-c.png",
           "imageSourceYear": 2025,
           "rank": 4
         },
