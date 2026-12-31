@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-30T13:47:37.238Z",
-  "startedAt": "2026-12-30T13:47:25.989Z",
+  "fetchedAt": "2026-12-31T13:59:29.457Z",
+  "startedAt": "2026-12-31T13:59:17.673Z",
   "sources": [
     {
       "year": 2024,
@@ -728,20 +728,20 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1682,
+      "totalVotesAcrossYears": 1683,
       "latestYear": 2025,
       "latestWinner": {
         "id": "w4nWb2mA3yA",
         "name": "Corgi Corki",
         "normalizedName": "Corgi",
         "normalizedKey": "corgi",
-        "votes": 33,
+        "votes": 34,
         "position": 9,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/PKglKP7anp0-c.png",
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.5076923076923077,
+      "latestWinnerShare": 0.5151515151515151,
       "consensusWinner": "Corgi",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -952,7 +952,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 3354,
+      "totalVotesAcrossYears": 3355,
       "latestYear": 2025,
       "latestWinner": {
         "id": "xVg7MeW3ryr",
@@ -965,7 +965,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.35294117647058826,
+      "latestWinnerShare": 0.34951456310679613,
       "consensusWinner": "Battle Academia",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -980,7 +980,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1693,
+      "totalVotesAcrossYears": 1694,
       "latestYear": 2025,
       "latestWinner": {
         "id": "NMnQbOezYg6",
@@ -993,7 +993,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.6060606060606061,
+      "latestWinnerShare": 0.5970149253731343,
       "consensusWinner": "Surprise Party",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -1761,7 +1761,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1762,
+      "totalVotesAcrossYears": 1763,
       "latestYear": 2025,
       "latestWinner": {
         "id": "XmZRbElWLZd",
@@ -1774,7 +1774,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.3972602739726027,
+      "latestWinnerShare": 0.3918918918918919,
       "consensusWinner": "Battle Queen",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -1817,7 +1817,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1727,
+      "totalVotesAcrossYears": 1728,
       "latestYear": 2025,
       "latestWinner": {
         "id": "NMnQbOeQBg6",
@@ -1830,7 +1830,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.29310344827586204,
+      "latestWinnerShare": 0.288135593220339,
       "consensusWinner": "Odyssey",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -1873,7 +1873,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1528,
+      "totalVotesAcrossYears": 1529,
       "latestYear": 2025,
       "latestWinner": {
         "id": "DwyodBAODnA",
@@ -1886,7 +1886,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.4098360655737705,
+      "latestWinnerShare": 0.4032258064516129,
       "consensusWinner": "Mecha",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -2181,20 +2181,20 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 2606,
+      "totalVotesAcrossYears": 2607,
       "latestYear": 2025,
       "latestWinner": {
         "id": "YVyPNqY7AgN",
         "name": "Elementalist Lux",
         "normalizedName": "Elementalist",
         "normalizedKey": "elementalist",
-        "votes": 46,
+        "votes": 47,
         "position": 7,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/PKglKPa4np0-c.png",
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.44660194174757284,
+      "latestWinnerShare": 0.4519230769230769,
       "consensusWinner": "Elementalist",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -2293,20 +2293,20 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1386,
+      "totalVotesAcrossYears": 1387,
       "latestYear": 2025,
       "latestWinner": {
         "id": "eJnvGEAKGgv",
         "name": "Inkshadow Master Yi",
         "normalizedName": "Inkshadow",
         "normalizedKey": "inkshadow",
-        "votes": 25,
+        "votes": 26,
         "position": 15,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/NoZrBbWNZ3x-c.png",
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.3787878787878788,
+      "latestWinnerShare": 0.3880597014925373,
       "consensusWinner": "Inkshadow",
       "consensusWins": 3,
       "changedFromPrevious": false
@@ -2678,7 +2678,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1100,
+      "totalVotesAcrossYears": 1101,
       "latestYear": 2025,
       "latestWinner": {
         "id": "NoZrR6R3pZ3",
@@ -2691,7 +2691,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.30612244897959184,
+      "latestWinnerShare": 0.3,
       "consensusWinner": "Nunu & Willump Bot",
       "consensusWins": 3,
       "changedFromPrevious": false
@@ -3098,7 +3098,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1114,
+      "totalVotesAcrossYears": 1115,
       "latestYear": 2025,
       "latestWinner": {
         "id": "BDyNQ6QLzZR",
@@ -3111,7 +3111,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.42857142857142855,
+      "latestWinnerShare": 0.4230769230769231,
       "consensusWinner": "Pretty Kitty",
       "consensusWins": 3,
       "changedFromPrevious": false
@@ -3350,7 +3350,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1095,
+      "totalVotesAcrossYears": 1096,
       "latestYear": 2025,
       "latestWinner": {
         "id": "BDyNQ6QJ7ZR",
@@ -3363,7 +3363,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.5571428571428572,
+      "latestWinnerShare": 0.5492957746478874,
       "consensusWinner": "Dark Star",
       "consensusWins": 2,
       "changedFromPrevious": true
@@ -4439,7 +4439,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 947,
+      "totalVotesAcrossYears": 948,
       "latestYear": 2025,
       "latestWinner": {
         "id": "BDyNQ6Qa7ZR",
@@ -4452,7 +4452,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.4444444444444444,
+      "latestWinnerShare": 0.43478260869565216,
       "consensusWinner": "Arcana",
       "consensusWins": 4,
       "changedFromPrevious": true
@@ -4523,7 +4523,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 2277,
+      "totalVotesAcrossYears": 2278,
       "latestYear": 2025,
       "latestWinner": {
         "id": "PKglG8GEEnp",
@@ -4536,7 +4536,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.3118279569892473,
+      "latestWinnerShare": 0.30851063829787234,
       "consensusWinner": "Spirit Blossom",
       "consensusWins": 3,
       "changedFromPrevious": false
@@ -4683,7 +4683,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 1892,
+      "totalVotesAcrossYears": 1893,
       "latestYear": 2025,
       "latestWinner": {
         "id": "e7ZJj1rXWZ3",
@@ -4696,7 +4696,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.45454545454545453,
+      "latestWinnerShare": 0.44871794871794873,
       "consensusWinner": "Galaxy Slayer",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -8817,16 +8817,16 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/eNg6vJL83gA/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/CorkiMains",
-      "totalVotes": 65,
-      "participantCount": 65,
-      "lastVoteAt": "2026-12-20T09:55:53.000Z",
+      "totalVotes": 66,
+      "participantCount": 66,
+      "lastVoteAt": "2026-12-31T00:06:40.000Z",
       "updatedAt": "2025-11-19T21:44:31.000Z",
       "winner": {
         "id": "w4nWb2mA3yA",
         "name": "Corgi Corki",
         "normalizedName": "Corgi",
         "normalizedKey": "corgi",
-        "votes": 33,
+        "votes": 34,
         "position": 9,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/PKglKP7anp0-c.png",
         "imageSourceYear": 2025,
@@ -8843,16 +8843,16 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.5076923076923077,
-      "marginVotes": 25,
-      "marginShare": 0.38461538461538464,
+      "winnerShare": 0.5151515151515151,
+      "marginVotes": 26,
+      "marginShare": 0.3939393939393939,
       "options": [
         {
           "id": "w4nWb2mA3yA",
           "name": "Corgi Corki",
           "normalizedName": "Corgi",
           "normalizedKey": "corgi",
-          "votes": 33,
+          "votes": 34,
           "position": 9,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/PKglKP7anp0-c.png",
           "imageSourceYear": 2025,
@@ -10355,9 +10355,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/e7ZJam7oWg3/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/ezrealmains",
-      "totalVotes": 102,
-      "participantCount": 102,
-      "lastVoteAt": "2026-12-22T06:18:37.000Z",
+      "totalVotes": 103,
+      "participantCount": 103,
+      "lastVoteAt": "2026-12-31T02:02:32.000Z",
       "updatedAt": "2025-11-19T21:44:44.000Z",
       "winner": {
         "id": "xVg7MeW3ryr",
@@ -10381,9 +10381,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.35294117647058826,
+      "winnerShare": 0.34951456310679613,
       "marginVotes": 27,
-      "marginShare": 0.2647058823529412,
+      "marginShare": 0.2621359223300971,
       "options": [
         {
           "id": "xVg7MeW3ryr",
@@ -10496,6 +10496,17 @@ window.POLL_DATA = {
           "rank": 10
         },
         {
+          "id": "3RnYb7a2xge",
+          "name": "PsyOps Ezreal",
+          "normalizedName": "PsyOps",
+          "normalizedKey": "psyops",
+          "votes": 3,
+          "position": 14,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/6QnML85oye9-c.png",
+          "imageSourceYear": 2025,
+          "rank": 11
+        },
+        {
           "id": "Q0ZpGDeYEgM",
           "name": "Faerie Court Ezreal",
           "normalizedName": "Faerie Court",
@@ -10504,7 +10515,7 @@ window.POLL_DATA = {
           "position": 17,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/poy9K4DDgJr-c.png",
           "imageSourceYear": 2025,
-          "rank": 11
+          "rank": 12
         },
         {
           "id": "ajnE73PYoZW",
@@ -10515,7 +10526,7 @@ window.POLL_DATA = {
           "position": 6,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/NMnQJWbGg6Y-c.png",
           "imageSourceYear": 2025,
-          "rank": 12
+          "rank": 13
         },
         {
           "id": "40ZmG9WmAna",
@@ -10525,17 +10536,6 @@ window.POLL_DATA = {
           "votes": 2,
           "position": 8,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/BDyNdNQOgRO-c.png",
-          "imageSourceYear": 2025,
-          "rank": 13
-        },
-        {
-          "id": "3RnYb7a2xge",
-          "name": "PsyOps Ezreal",
-          "normalizedName": "PsyOps",
-          "normalizedKey": "psyops",
-          "votes": 2,
-          "position": 14,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/6QnML85oye9-c.png",
           "imageSourceYear": 2025,
           "rank": 14
         },
@@ -10638,9 +10638,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/w4nWW5P1WnA/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/FiddlesticksMains",
-      "totalVotes": 66,
-      "participantCount": 66,
-      "lastVoteAt": "2026-12-22T06:29:59.000Z",
+      "totalVotes": 67,
+      "participantCount": 67,
+      "lastVoteAt": "2026-12-31T02:03:05.000Z",
       "updatedAt": "2025-11-19T21:44:45.000Z",
       "winner": {
         "id": "NMnQbOezYg6",
@@ -10664,9 +10664,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.6060606060606061,
+      "winnerShare": 0.5970149253731343,
       "marginVotes": 29,
-      "marginShare": 0.4393939393939394,
+      "marginShare": 0.43283582089552236,
       "options": [
         {
           "id": "NMnQbOezYg6",
@@ -10757,6 +10757,17 @@ window.POLL_DATA = {
           "rank": 8
         },
         {
+          "id": "eJnvGEAxEgv",
+          "name": "Praetorian Fiddlesticks",
+          "normalizedName": "Praetorian",
+          "normalizedKey": "praetorian",
+          "votes": 1,
+          "position": 9,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/LVyKdj4Kn04-c.png",
+          "imageSourceYear": 2025,
+          "rank": 9
+        },
+        {
           "id": "kogjGM5ePZ6",
           "name": "Union Jack Fiddlesticks",
           "normalizedName": "Union Jack",
@@ -10765,7 +10776,7 @@ window.POLL_DATA = {
           "position": 2,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/PbZqrYxGyN1-c.png",
           "imageSourceYear": 2025,
-          "rank": 9
+          "rank": 10
         },
         {
           "id": "GJn49WOD3gz",
@@ -10776,7 +10787,7 @@ window.POLL_DATA = {
           "position": 3,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/mpnbNObwn5J-c.png",
           "imageSourceYear": 2025,
-          "rank": 10
+          "rank": 11
         },
         {
           "id": "wby5B7EwKnA",
@@ -10787,7 +10798,7 @@ window.POLL_DATA = {
           "position": 5,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/XmZRm7b3gdb-c.png",
           "imageSourceYear": 2025,
-          "rank": 11
+          "rank": 12
         },
         {
           "id": "BDyNQ6WYeZR",
@@ -10797,17 +10808,6 @@ window.POLL_DATA = {
           "votes": 0,
           "position": 8,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/2ayLdbwzy4k-c.png",
-          "imageSourceYear": 2025,
-          "rank": 12
-        },
-        {
-          "id": "eJnvGEAxEgv",
-          "name": "Praetorian Fiddlesticks",
-          "normalizedName": "Praetorian",
-          "normalizedKey": "praetorian",
-          "votes": 0,
-          "position": 9,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/LVyKdj4Kn04-c.png",
           "imageSourceYear": 2025,
           "rank": 13
         }
@@ -15493,9 +15493,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/ajnE1QmpAnW/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/KatarinaMains",
-      "totalVotes": 73,
-      "participantCount": 73,
-      "lastVoteAt": "2026-12-22T07:09:11.000Z",
+      "totalVotes": 74,
+      "participantCount": 74,
+      "lastVoteAt": "2026-12-31T01:58:52.000Z",
       "updatedAt": "2025-11-19T21:45:31.000Z",
       "winner": {
         "id": "XmZRbElWLZd",
@@ -15509,19 +15509,19 @@ window.POLL_DATA = {
         "rank": 1
       },
       "runnerUp": {
-        "id": "2ayLwDaE3Z4",
-        "name": "Prestige Faerie Court Katarina",
-        "normalizedName": "Prestige Faerie Court",
-        "normalizedKey": "prestige faerie court",
-        "votes": 6,
-        "position": 16,
-        "imageUrl": "https://cdn.strawpoll.com/images/polls/options/Q0ZprdoGnMB-c.png",
+        "id": "LVyK4BzO5n0",
+        "name": "Chosen of the Wolf Katarina",
+        "normalizedName": "Chosen of the Wolf",
+        "normalizedKey": "chosen of the wolf",
+        "votes": 7,
+        "position": 17,
+        "imageUrl": "https://cdn.strawpoll.com/images/polls/options/kogjrqpNg6M-c.png",
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.3972602739726027,
-      "marginVotes": 23,
-      "marginShare": 0.3150684931506849,
+      "winnerShare": 0.3918918918918919,
+      "marginVotes": 22,
+      "marginShare": 0.2972972972972973,
       "options": [
         {
           "id": "XmZRbElWLZd",
@@ -15535,6 +15535,17 @@ window.POLL_DATA = {
           "rank": 1
         },
         {
+          "id": "LVyK4BzO5n0",
+          "name": "Chosen of the Wolf Katarina",
+          "normalizedName": "Chosen of the Wolf",
+          "normalizedKey": "chosen of the wolf",
+          "votes": 7,
+          "position": 17,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/kogjrqpNg6M-c.png",
+          "imageSourceYear": 2025,
+          "rank": 2
+        },
+        {
           "id": "2ayLwDaE3Z4",
           "name": "Prestige Faerie Court Katarina",
           "normalizedName": "Prestige Faerie Court",
@@ -15542,17 +15553,6 @@ window.POLL_DATA = {
           "votes": 6,
           "position": 16,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/Q0ZprdoGnMB-c.png",
-          "imageSourceYear": 2025,
-          "rank": 2
-        },
-        {
-          "id": "LVyK4BzO5n0",
-          "name": "Chosen of the Wolf Katarina",
-          "normalizedName": "Chosen of the Wolf",
-          "normalizedKey": "chosen of the wolf",
-          "votes": 6,
-          "position": 17,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/kogjrqpNg6M-c.png",
           "imageSourceYear": 2025,
           "rank": 3
         },
@@ -15982,9 +15982,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/e2naXWV7lyB/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/KaynMains",
-      "totalVotes": 58,
-      "participantCount": 58,
-      "lastVoteAt": "2026-12-22T07:23:24.000Z",
+      "totalVotes": 59,
+      "participantCount": 59,
+      "lastVoteAt": "2026-12-31T01:55:48.000Z",
       "updatedAt": "2025-11-19T21:45:34.000Z",
       "winner": {
         "id": "NMnQbOeQBg6",
@@ -16008,9 +16008,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.29310344827586204,
+      "winnerShare": 0.288135593220339,
       "marginVotes": 3,
-      "marginShare": 0.05172413793103448,
+      "marginShare": 0.05084745762711865,
       "options": [
         {
           "id": "NMnQbOeQBg6",
@@ -16039,7 +16039,7 @@ window.POLL_DATA = {
           "name": "Snow Moon Kayn",
           "normalizedName": "Snow Moon",
           "normalizedKey": "snow moon",
-          "votes": 12,
+          "votes": 13,
           "position": 5,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/XmZRm7Mxgdb-c.png",
           "imageSourceYear": 2025,
@@ -16273,9 +16273,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/PKgleobNoZp/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/KhaZixMains",
-      "totalVotes": 61,
-      "participantCount": 61,
-      "lastVoteAt": "2026-12-03T04:21:09.000Z",
+      "totalVotes": 62,
+      "participantCount": 62,
+      "lastVoteAt": "2026-12-31T01:57:30.000Z",
       "updatedAt": "2025-11-19T21:45:37.000Z",
       "winner": {
         "id": "DwyodBAODnA",
@@ -16293,15 +16293,15 @@ window.POLL_DATA = {
         "name": "Dark Star Kha'Zix",
         "normalizedName": "Dark Star",
         "normalizedKey": "dark star",
-        "votes": 15,
+        "votes": 16,
         "position": 4,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/Q0ZprdxGnMB-c.png",
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.4098360655737705,
-      "marginVotes": 10,
-      "marginShare": 0.16393442622950818,
+      "winnerShare": 0.4032258064516129,
+      "marginVotes": 9,
+      "marginShare": 0.14516129032258066,
       "options": [
         {
           "id": "DwyodBAODnA",
@@ -16319,7 +16319,7 @@ window.POLL_DATA = {
           "name": "Dark Star Kha'Zix",
           "normalizedName": "Dark Star",
           "normalizedKey": "dark star",
-          "votes": 15,
+          "votes": 16,
           "position": 4,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/Q0ZprdxGnMB-c.png",
           "imageSourceYear": 2025,
@@ -18220,16 +18220,16 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/mpnb178rGy5/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/lux",
-      "totalVotes": 103,
-      "participantCount": 103,
-      "lastVoteAt": "2026-12-27T00:33:26.000Z",
+      "totalVotes": 104,
+      "participantCount": 104,
+      "lastVoteAt": "2026-12-30T21:51:15.000Z",
       "updatedAt": "2025-11-19T21:45:59.000Z",
       "winner": {
         "id": "YVyPNqY7AgN",
         "name": "Elementalist Lux",
         "normalizedName": "Elementalist",
         "normalizedKey": "elementalist",
-        "votes": 46,
+        "votes": 47,
         "position": 7,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/PKglKPa4np0-c.png",
         "imageSourceYear": 2025,
@@ -18246,16 +18246,16 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.44660194174757284,
-      "marginVotes": 31,
-      "marginShare": 0.30097087378640774,
+      "winnerShare": 0.4519230769230769,
+      "marginVotes": 32,
+      "marginShare": 0.3076923076923077,
       "options": [
         {
           "id": "YVyPNqY7AgN",
           "name": "Elementalist Lux",
           "normalizedName": "Elementalist",
           "normalizedKey": "elementalist",
-          "votes": 46,
+          "votes": 47,
           "position": 7,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/PKglKPa4np0-c.png",
           "imageSourceYear": 2025,
@@ -19077,16 +19077,16 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/PKgleobmoZp/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/yimo",
-      "totalVotes": 66,
-      "participantCount": 66,
-      "lastVoteAt": "2026-12-22T09:42:00.000Z",
+      "totalVotes": 67,
+      "participantCount": 67,
+      "lastVoteAt": "2026-12-30T21:50:42.000Z",
       "updatedAt": "2025-11-19T21:46:05.000Z",
       "winner": {
         "id": "eJnvGEAKGgv",
         "name": "Inkshadow Master Yi",
         "normalizedName": "Inkshadow",
         "normalizedKey": "inkshadow",
-        "votes": 25,
+        "votes": 26,
         "position": 15,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/NoZrBbWNZ3x-c.png",
         "imageSourceYear": 2025,
@@ -19103,16 +19103,16 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.3787878787878788,
-      "marginVotes": 16,
-      "marginShare": 0.24242424242424243,
+      "winnerShare": 0.3880597014925373,
+      "marginVotes": 17,
+      "marginShare": 0.2537313432835821,
       "options": [
         {
           "id": "eJnvGEAKGgv",
           "name": "Inkshadow Master Yi",
           "normalizedName": "Inkshadow",
           "normalizedKey": "inkshadow",
-          "votes": 25,
+          "votes": 26,
           "position": 15,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/NoZrBbWNZ3x-c.png",
           "imageSourceYear": 2025,
@@ -21455,9 +21455,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/e7ZJam7KLg3/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/nunumains",
-      "totalVotes": 49,
-      "participantCount": 49,
-      "lastVoteAt": "2026-12-27T03:36:05.000Z",
+      "totalVotes": 50,
+      "participantCount": 50,
+      "lastVoteAt": "2026-12-31T02:01:33.000Z",
       "updatedAt": "2025-11-19T21:46:31.000Z",
       "winner": {
         "id": "NoZrR6R3pZ3",
@@ -21481,9 +21481,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.30612244897959184,
+      "winnerShare": 0.3,
       "marginVotes": 4,
-      "marginShare": 0.08163265306122448,
+      "marginShare": 0.08,
       "options": [
         {
           "id": "NoZrR6R3pZ3",
@@ -21563,6 +21563,17 @@ window.POLL_DATA = {
           "rank": 7
         },
         {
+          "id": "eNg6MYM9LnA",
+          "name": "Cosmic Paladins Nunu & Willump",
+          "normalizedName": "Cosmic Paladins",
+          "normalizedKey": "cosmic paladins",
+          "votes": 2,
+          "position": 11,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/bVg8P4xMgYa-c.png",
+          "imageSourceYear": 2025,
+          "rank": 8
+        },
+        {
           "id": "61gDkxkmAnw",
           "name": "Space Groove Nunu & Willump",
           "normalizedName": "Space Groove",
@@ -21570,17 +21581,6 @@ window.POLL_DATA = {
           "votes": 1,
           "position": 9,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/6QnML8zAye9-c.png",
-          "imageSourceYear": 2025,
-          "rank": 8
-        },
-        {
-          "id": "eNg6MYM9LnA",
-          "name": "Cosmic Paladins Nunu & Willump",
-          "normalizedName": "Cosmic Paladins",
-          "normalizedKey": "cosmic paladins",
-          "votes": 1,
-          "position": 11,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/bVg8P4xMgYa-c.png",
           "imageSourceYear": 2025,
           "rank": 9
         },
@@ -23808,9 +23808,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/6QnMQ2lY7ne/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/Rengarmains",
-      "totalVotes": 77,
-      "participantCount": 77,
-      "lastVoteAt": "2026-12-16T05:58:31.000Z",
+      "totalVotes": 78,
+      "participantCount": 78,
+      "lastVoteAt": "2026-12-31T01:58:13.000Z",
       "updatedAt": "2025-11-19T21:46:55.000Z",
       "winner": {
         "id": "BDyNQ6QLzZR",
@@ -23834,9 +23834,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.42857142857142855,
+      "winnerShare": 0.4230769230769231,
       "marginVotes": 9,
-      "marginShare": 0.11688311688311688,
+      "marginShare": 0.11538461538461539,
       "options": [
         {
           "id": "BDyNQ6QLzZR",
@@ -23887,7 +23887,7 @@ window.POLL_DATA = {
           "name": "Mecha Rengar",
           "normalizedName": "Mecha",
           "normalizedKey": "mecha",
-          "votes": 3,
+          "votes": 4,
           "position": 4,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/PbZqrqmWyN1-c.png",
           "imageSourceYear": 2025,
@@ -25266,9 +25266,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/eJnvVAJwanv/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/shacomains",
-      "totalVotes": 70,
-      "participantCount": 70,
-      "lastVoteAt": "2026-11-11T04:37:19.000Z",
+      "totalVotes": 71,
+      "participantCount": 71,
+      "lastVoteAt": "2026-12-31T02:00:57.000Z",
       "updatedAt": "2025-11-19T21:47:09.000Z",
       "winner": {
         "id": "BDyNQ6QJ7ZR",
@@ -25292,9 +25292,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.5571428571428572,
+      "winnerShare": 0.5492957746478874,
       "marginVotes": 33,
-      "marginShare": 0.4714285714285714,
+      "marginShare": 0.4647887323943662,
       "options": [
         {
           "id": "BDyNQ6QJ7ZR",
@@ -25323,7 +25323,7 @@ window.POLL_DATA = {
           "name": "Soul Fighter Shaco",
           "normalizedName": "Soul Fighter",
           "normalizedKey": "soul fighter",
-          "votes": 5,
+          "votes": 6,
           "position": 12,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/e2naoDrwZBO-c.png",
           "imageSourceYear": 2025,
@@ -32024,9 +32024,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/7rnzVA2BanO/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/XerathMains",
-      "totalVotes": 45,
-      "participantCount": 45,
-      "lastVoteAt": "2026-12-22T11:08:57.000Z",
+      "totalVotes": 46,
+      "participantCount": 46,
+      "lastVoteAt": "2026-12-31T02:00:17.000Z",
       "updatedAt": "2025-11-19T21:48:13.000Z",
       "winner": {
         "id": "BDyNQ6Qa7ZR",
@@ -32050,9 +32050,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.4444444444444444,
+      "winnerShare": 0.43478260869565216,
       "marginVotes": 11,
-      "marginShare": 0.24444444444444444,
+      "marginShare": 0.2391304347826087,
       "options": [
         {
           "id": "BDyNQ6Qa7ZR",
@@ -32081,7 +32081,7 @@ window.POLL_DATA = {
           "name": "Crystalis Indomitus Xerath",
           "normalizedName": "Crystalis Indomitus",
           "normalizedKey": "crystalis indomitus",
-          "votes": 7,
+          "votes": 8,
           "position": 8,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/7rnzr8qDnOl-c.png",
           "imageSourceYear": 2025,
@@ -32576,9 +32576,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/e6Z2ARLN5gN/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/YoneMains",
-      "totalVotes": 93,
-      "participantCount": 93,
-      "lastVoteAt": "2026-12-26T21:19:53.000Z",
+      "totalVotes": 94,
+      "participantCount": 94,
+      "lastVoteAt": "2026-12-31T01:59:44.000Z",
       "updatedAt": "2025-11-19T21:48:17.000Z",
       "winner": {
         "id": "PKglG8GEEnp",
@@ -32596,15 +32596,15 @@ window.POLL_DATA = {
         "name": "Spirit Blossom Yone",
         "normalizedName": "Spirit Blossom",
         "normalizedKey": "spirit blossom",
-        "votes": 21,
+        "votes": 22,
         "position": 1,
         "imageUrl": "https://cdn.strawpoll.com/images/polls/options/B2ZBdBvBnJq-c.png",
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.3118279569892473,
-      "marginVotes": 8,
-      "marginShare": 0.08602150537634409,
+      "winnerShare": 0.30851063829787234,
+      "marginVotes": 7,
+      "marginShare": 0.07446808510638298,
       "options": [
         {
           "id": "PKglG8GEEnp",
@@ -32622,7 +32622,7 @@ window.POLL_DATA = {
           "name": "Spirit Blossom Yone",
           "normalizedName": "Spirit Blossom",
           "normalizedKey": "spirit blossom",
-          "votes": 21,
+          "votes": 22,
           "position": 1,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/B2ZBdBvBnJq-c.png",
           "imageSourceYear": 2025,
@@ -33295,9 +33295,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/xVg71mL4Myr/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/zedmains",
-      "totalVotes": 77,
-      "participantCount": 77,
-      "lastVoteAt": "2026-12-22T11:13:04.000Z",
+      "totalVotes": 78,
+      "participantCount": 78,
+      "lastVoteAt": "2026-12-31T01:56:38.000Z",
       "updatedAt": "2025-11-19T21:48:26.000Z",
       "winner": {
         "id": "e7ZJj1rXWZ3",
@@ -33321,9 +33321,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.45454545454545453,
+      "winnerShare": 0.44871794871794873,
       "marginVotes": 23,
-      "marginShare": 0.2987012987012987,
+      "marginShare": 0.2948717948717949,
       "options": [
         {
           "id": "e7ZJj1rXWZ3",
@@ -33348,6 +33348,17 @@ window.POLL_DATA = {
           "rank": 2
         },
         {
+          "id": "3RnYb7J9Dge",
+          "name": "Quantum Galaxy Slayer Zed",
+          "normalizedName": "Quantum Galaxy Slayer",
+          "normalizedKey": "quantum galaxy slayer",
+          "votes": 6,
+          "position": 13,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/NoZrBe4NZ3x-c.png",
+          "imageSourceYear": 2025,
+          "rank": 3
+        },
+        {
           "id": "QrgeGv4ELyp",
           "name": "Prestige Spirit Blossom Zed",
           "normalizedName": "Prestige Spirit Blossom",
@@ -33355,17 +33366,6 @@ window.POLL_DATA = {
           "votes": 6,
           "position": 14,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/bVg8PjdegYa-c.png",
-          "imageSourceYear": 2025,
-          "rank": 3
-        },
-        {
-          "id": "3RnYb7J9Dge",
-          "name": "Quantum Galaxy Slayer Zed",
-          "normalizedName": "Quantum Galaxy Slayer",
-          "normalizedKey": "quantum galaxy slayer",
-          "votes": 5,
-          "position": 13,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/NoZrBe4NZ3x-c.png",
           "imageSourceYear": 2025,
           "rank": 4
         },
