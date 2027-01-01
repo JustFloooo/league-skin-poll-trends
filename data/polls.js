@@ -1,6 +1,6 @@
 window.POLL_DATA = {
-  "fetchedAt": "2026-12-31T13:59:29.457Z",
-  "startedAt": "2026-12-31T13:59:17.673Z",
+  "fetchedAt": "2027-01-01T14:38:39.827Z",
+  "startedAt": "2027-01-01T14:38:28.591Z",
   "sources": [
     {
       "year": 2024,
@@ -92,7 +92,7 @@ window.POLL_DATA = {
         2025
       ],
       "yearCount": 5,
-      "totalVotesAcrossYears": 5880,
+      "totalVotesAcrossYears": 5881,
       "latestYear": 2025,
       "latestWinner": {
         "id": "poy9DpYJwZJ",
@@ -105,7 +105,7 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 1
       },
-      "latestWinnerShare": 0.3055555555555556,
+      "latestWinnerShare": 0.30434782608695654,
       "consensusWinner": "Spirit Blossom",
       "consensusWins": 5,
       "changedFromPrevious": false
@@ -5036,9 +5036,9 @@ window.POLL_DATA = {
       "resultsUrl": "https://strawpoll.com/NMnQNewrBg6/results",
       "redditUrl": "https://www.reddit.com/r/leagueoflegends/comments/1q3n8ll/best_skin_per_champion_2025/",
       "subreddit": "r/AhriMains",
-      "totalVotes": 252,
-      "participantCount": 252,
-      "lastVoteAt": "2026-12-27T00:35:40.000Z",
+      "totalVotes": 253,
+      "participantCount": 253,
+      "lastVoteAt": "2027-01-01T04:06:35.000Z",
       "updatedAt": "2025-11-19T21:43:55.000Z",
       "winner": {
         "id": "poy9DpYJwZJ",
@@ -5062,9 +5062,9 @@ window.POLL_DATA = {
         "imageSourceYear": 2025,
         "rank": 2
       },
-      "winnerShare": 0.3055555555555556,
+      "winnerShare": 0.30434782608695654,
       "marginVotes": 35,
-      "marginShare": 0.1388888888888889,
+      "marginShare": 0.1383399209486166,
       "options": [
         {
           "id": "poy9DpYJwZJ",
@@ -5243,6 +5243,17 @@ window.POLL_DATA = {
           "rank": 16
         },
         {
+          "id": "NoZrR6pm3Z3",
+          "name": "Prestige K/DA Ahri",
+          "normalizedName": "Prestige K/DA",
+          "normalizedKey": "prestige k da",
+          "votes": 3,
+          "position": 10,
+          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/Qrgerm0XZpY-c.png",
+          "imageSourceYear": 2025,
+          "rank": 17
+        },
+        {
           "id": "NMnQbOPQAg6",
           "name": "Dynasty Ahri",
           "normalizedName": "Dynasty",
@@ -5251,7 +5262,7 @@ window.POLL_DATA = {
           "position": 1,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/ajnEdxLByWV-c.png",
           "imageSourceYear": 2025,
-          "rank": 17
+          "rank": 18
         },
         {
           "id": "YVyPNqP5AgN",
@@ -5261,17 +5272,6 @@ window.POLL_DATA = {
           "votes": 2,
           "position": 5,
           "imageUrl": "https://cdn.strawpoll.com/images/polls/options/e2naozdAZBO-c.png",
-          "imageSourceYear": 2025,
-          "rank": 18
-        },
-        {
-          "id": "NoZrR6pm3Z3",
-          "name": "Prestige K/DA Ahri",
-          "normalizedName": "Prestige K/DA",
-          "normalizedKey": "prestige k da",
-          "votes": 2,
-          "position": 10,
-          "imageUrl": "https://cdn.strawpoll.com/images/polls/options/Qrgerm0XZpY-c.png",
           "imageSourceYear": 2025,
           "rank": 19
         },
